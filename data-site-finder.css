@@ -1,0 +1,39 @@
+/* PitchMantis Football Data Site Finder: the shared picker engine, in PitchMantis's own look
+   (pitch green #00A878 on dark #18231e, chalk-white). Scoped to .pmtool so nothing leaks into GL's page styles. */
+.pmtool{--pk-bg:#18231e;--pk-ink:#F3F4F6;--pk-sub:#C9D6CF;--pk-accent:#00A878;--pk-line:rgba(243,244,246,.16);
+  margin:8px 0 24px;border-radius:18px;padding:26px 24px;color:var(--pk-ink);
+  background:radial-gradient(600px 300px at 0% 115%,rgba(0,168,120,.26),transparent 70%),var(--pk-bg)}
+.pmtool .pk-q{border:0;margin:0;padding:0;min-width:0}
+.pmtool .pk-legend{font-size:clamp(20px,2.4vw,26px);font-weight:800;letter-spacing:-.01em;color:#fff;padding:0;margin:0 0 6px}
+.pmtool .pk-legend:focus{outline:none}
+.pmtool .pk-step{font-size:13px;color:var(--pk-sub);margin:0 0 16px}
+.pmtool .pk-opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px;margin:0 0 18px}
+.pmtool .pk-opt{display:flex;align-items:center;gap:10px;min-height:48px;padding:10px 14px;border-radius:12px;cursor:pointer;
+  background:rgba(243,244,246,.06);border:1.5px solid var(--pk-line);font-size:15.5px;line-height:1.35}
+.pmtool .pk-opt:hover{border-color:rgba(0,168,120,.7)}
+.pmtool .pk-opt input{accent-color:var(--pk-accent);width:18px;height:18px;flex:0 0 auto;margin:0}
+.pmtool .pk-opt:has(input:checked){border-color:var(--pk-accent);background:rgba(0,168,120,.16)}
+.pmtool .pk-opt:has(input:focus-visible){outline:3px solid var(--pk-accent);outline-offset:2px}
+.pmtool .pk-nav{display:flex;gap:10px;flex-wrap:wrap}
+.pmtool .pk-btn{min-height:46px;padding:0 20px;border-radius:999px;font-weight:800;font-size:15px;cursor:pointer;border:2px solid var(--pk-accent);
+  background:var(--pk-accent);color:#0d1712}
+.pmtool .pk-back{background:transparent;color:var(--pk-ink);border-color:rgba(243,244,246,.35)}
+.pmtool .pk-btn:disabled{opacity:.45;cursor:not-allowed}
+.pmtool .pk-btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.pmtool .pk-h{font-size:clamp(20px,2.4vw,26px);font-weight:800;color:#fff;margin:0 0 14px}
+.pmtool .pk-h:focus{outline:none}
+.pmtool .pk-card{background:#fff;color:#0F172A;border-radius:12px;padding:14px 16px;margin:0 0 10px}
+.pmtool .pk-ct{font-size:17px;font-weight:800;margin:0 0 4px}
+.pmtool .pk-cd{font-size:14.5px;line-height:1.5;color:#334155;margin:0 0 6px}
+.pmtool .pk-links{font-size:14px;margin:0}.pmtool .pk-links a{color:#065f46;font-weight:700}
+.pmtool .pk-lh{font-size:16px;font-weight:800;margin:18px 0 4px;color:#fff}
+.pmtool .pk-note{font-size:13px;color:var(--pk-sub);margin:0 0 8px}
+.pmtool .pk-list{list-style:none;margin:0 0 14px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px}
+.pmtool .pk-list li{background:rgba(243,244,246,.07);border:1px solid var(--pk-line);border-radius:10px;padding:10px 12px}
+.pmtool .pk-list a{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.pmtool .pk-fixed{font-size:13.5px;color:var(--pk-sub);margin:8px 0}
+.pmtool .pk-fixed:first-of-type{color:#fff;font-weight:700}
+.pmtool .pk-privacy{font-size:12.5px;color:#9FB3A9;margin:12px 0 0}
+.pmtool .pk-again{margin-top:6px}
+.pmtool .pk-live{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media(max-width:640px){.pmtool{padding:20px 16px;border-radius:14px}.pmtool .pk-opts{grid-template-columns:1fr}}
